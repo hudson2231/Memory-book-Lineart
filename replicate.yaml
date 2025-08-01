@@ -1,0 +1,8 @@
+name: memory-books-lineart
+description: Convert customer-uploaded photos into detailed coloring book line art using AI
+input:
+  - name: image
+    type: file
+    description: The image to convert to line art
+output:
+  type: file
